@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: pihole-config
+data:
+  TZ: "America/Denver"
+  PIHOLE_DNS_1: "8.8.8.8"
+  PIHOLE_DNS_2: "1.1.1.1"
+  DNSMASQ_LISTENING: "all"
